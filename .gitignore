@@ -1,0 +1,45 @@
+# Rust build output
+/target/
+**/target/
+
+# Swift Package Manager and Xcode build output
+.build/
+**/.build/
+.swiftpm/
+**/.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local install and tool metadata
+.railway/
+.direnv/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+/*.key.json
+/issuer.key.json
+
+# Local wallet, challenge, and credential artifacts
+/wallet*.json
+/challenge*.json
+/*.vc.jwt
+/*.vc.json
+/*.credential.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# Editor metadata
+.idea/
+.vscode/

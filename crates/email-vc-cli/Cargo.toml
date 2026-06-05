@@ -1,0 +1,24 @@
+[package]
+name = "email-vc-cli"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+email-vc-core = { path = "../email-vc-core" }
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+
+[[bin]]
+name = "email-vc-cli"
+path = "src/main.rs"
+
+[[bin]]
+name = "vmail"
+path = "src/main.rs"

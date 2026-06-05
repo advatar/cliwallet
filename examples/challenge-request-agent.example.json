@@ -1,0 +1,16 @@
+{
+  "email": "johansellstrom+codex@iproov.com",
+  "subject_type": "agent",
+  "holder_did": "did:key:z6MkiExampleAgentWallet",
+  "holder_public_key_jwk": {
+    "kty": "OKP",
+    "crv": "Ed25519",
+    "x": "7Sg3mK1p3zE-example-public-key-base64url",
+    "kid": "codex-local-agent-key"
+  },
+  "agent": {
+    "agent_instance_id": "codex:johansellstrom:macbook-pro:2026-05",
+    "agent_class": "codex",
+    "operator_hint": "johan.sellstrom@iproov.com"
+  }
+}

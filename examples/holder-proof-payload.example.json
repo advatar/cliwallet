@@ -1,0 +1,10 @@
+{
+  "typ": "email-vc-holder-proof-v1",
+  "challenge_id": "01234567-89ab-cdef-0123-456789abcdef",
+  "nonce": "nonce-from-issuer",
+  "email": "johansellstrom+codex@iproov.com",
+  "holder_did": "did:key:z6MkiExampleAgentWallet",
+  "holder_jwk_thumbprint": "jwk-thumbprint-example",
+  "aud": "https://issuer.example",
+  "iat": 1760000000
+}

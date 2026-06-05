@@ -1,0 +1,8 @@
+services:
+  issuer:
+    build: .
+    command: ["serve", "--listen", "0.0.0.0:8080", "--issuer", "http://localhost:8080", "--issuer-key", "/data/issuer.key.json", "--dev-return-code"]
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./issuer.key.json:/data/issuer.key.json:ro

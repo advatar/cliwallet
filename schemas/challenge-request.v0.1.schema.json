@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.wauth.dev/email-vc-challenge-request.v0.1.schema.json",
+  "title": "Email VC Challenge Request v0.1",
+  "type": "object",
+  "required": ["email", "subject_type", "holder_did", "holder_public_key_jwk"],
+  "properties": {
+    "email": {"type": "string"},
+    "subject_type": {"enum": ["user", "agent"]},
+    "holder_did": {"type": "string"},
+    "holder_public_key_jwk": {"type": "object"},
+    "agent": {"type": "object"}
+  }
+}
